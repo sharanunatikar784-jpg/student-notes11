@@ -1,0 +1,23 @@
+mkdir exp11,cd exp11,git init
+vi student.py 
+def display_student():
+name=
+age= 
+print
+print
+display_student()
+cat student.py,  git add student.py,   git -c user.name=" (1) " -c user.email="   " commit -m"created student system"
+git log --oneline
+vi student.py( add department)
+cat student.py
+git add student.py
+git -c user.name=" (2)" -c user.email=" " commit -m"added department"
+git diff
+vi student.py(add college and print),,cat student.py,,git add student.py
+git -c name="(1) " -c user.email="" commit -m"added college"
+git log --oneline
+vi student.py,  py student.py
+git log --author="(1)"
+git log --author="(1)" --since="date" --until="date"
+git blame student.py
+git log --pretty=format:"%h | %an | %ad | %s" --date=short
